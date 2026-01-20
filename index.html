@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation</title>
+    <style>
+          .container{
+         background-color: aquamarine;
+         width: 30vw;
+         height: 80vh;
+    }
+    .box{
+        width: 34px;
+        height: 45px;
+        
+       /* animation-name: junikiAnimation;
+        animation-duration: 3s; 
+    animation-iteration-count: infinite; 
+animation-timing-function: ease-out; 
+animation-delay: 2s;
+animation-direction: alternate;
+animation-play-state: running;*/
+animation:junikiAnimation 1s ease-out 2s 3  forwards,juni2 1s ease-out 2s 3 forwards ;}
+    @keyframes junikiAnimation {
+        from{
+background-color: brown;
+        }
+        to{
+            transform: translate(1000px);
+            background-color: chartreuse;
+        }
+    }
+    @keyframes juni2{
+        0%{
+            transform: rotate(100deg);
+        }
+        20%{
+            transform: rotate(200deg);
+        }
+       80%{
+        transform: rotate(350deg);
+       }
+    }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            Box
+        </div>
+    
+</body>
+</html>
